@@ -1,0 +1,71 @@
+body {
+  background-color: #fdf6ec;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+.game {
+  margin-top: 50px;
+}
+
+.emoji-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.emoji-btn {
+  font-size: 2.5rem;
+  padding: 10px;
+  border: none;
+  background: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.emoji-btn:hover {
+  background: #ffe082;
+  transform: scale(1.1);
+}
+
+.save-section {
+  margin-top: 25px;
+}
+
+.save-section input {
+  padding: 8px;
+  font-size: 1rem;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.save-section button {
+  margin-top: 5px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #ffb300;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.save-section button:hover {
+  background-color: #ffa000;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fff3e0;
+  margin: 5px auto;
+  padding: 8px 15px;
+  width: fit-content;
+  border-radius: 10px;
+}
